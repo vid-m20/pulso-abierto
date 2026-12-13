@@ -139,7 +139,8 @@ Configuración prevista:
 - Build productivo: generado correctamente.
 - Preview: verificado correctamente.
 - ESLint: sin errores ni advertencias.
-- Despliegue en Vercel: pendiente de confirmar.
+- Despliegue en Vercel: completado correctamente.
+- URL de producción: https://pulso-abierto-psi-one.vercel.app
 - Fecha de verificación local: 12/12/2026.
 
 ## Autor
